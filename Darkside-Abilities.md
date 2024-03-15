@@ -1,6 +1,8 @@
 # The Darkside
 
-### _"The dark side of the Force is a pathway to many abilities some consider to be unnatural." — Chancellor Palpatine_
+> _"The dark side of the Force is a pathway to many abilities some consider to be unnatural." — Chancellor Palpatine_
+
+
 
 The dark side of the Force was considered by the Jedi to be the element aligned with selfishness, fear, hatred, aggression, and malice toward all living things. Such emotions seemed to increase the strength and abilities of a user of the dark side, providing a path towards personal power and the destruction or control of all opposition.
 
