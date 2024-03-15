@@ -7,6 +7,6 @@ This mod is a passionate project that I started at the of November 2023. I have 
 
 **Steam** - https://steamcommunity.com/sharedfiles/filedetails/?id=3100942433
 
-**Reddit ** - https://www.reddit.com/user/Minimum-Active6821
+**Reddit** - https://www.reddit.com/user/Minimum-Active6821
 
 <a href='https://ko-fi.com/F1F0UX5V8' target='_blank'><img height='72' style='border:0px;height:72px;' src='https://storage.ko-fi.com/cdn/kofi5.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
